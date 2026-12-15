@@ -55,6 +55,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-a-perturbed-threefold-saddle-point-formulation-yielding-new-mixed-finite-element-methods-for-poroelasticity-with-reduced-symmetry-with-alonso-bustos-gabriel-gatica-and-ricardo-ruiz-baier-was-accepted-for-publication-in-esaim-m2an",
           title: 'Our paper A perturbed threefold saddle-point formulation yielding new mixed finite element methods...',
           description: "",
+          section: "News",},{id: "news-together-with-the-guys-i-m-visiting-eth-zürich-to-attend-kaibo-s-nachdiplom-lectures-on-finite-element-tensor-calculus-this-visit-is-made-possible-by-ralf-s-hospitality",
+          title: 'Together with the guys, I’m visiting ETH Zürich to attend Kaibo’s Nachdiplom Lectures...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
