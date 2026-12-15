@@ -28,7 +28,7 @@ latest_posts:
 
 <div style="text-align: justify;" markdown="1">
 
-I'm an incoming DPhil student in Mathematics at the University of Oxford (Pembroke College), under the supervision of [Prof. Kaibo Hu](https://kaibohu.github.io/). You can find my institutional page [here](https://maths.ox.ac.uk/people/Benjamin.venegassolis).
+I'm a first year DPhil student in Mathematics at the University of Oxford (proud member of Pembroke College), under the supervision of [Prof. Kaibo Hu](https://kaibohu.github.io/). You can find my institutional page [here](https://maths.ox.ac.uk/people/Benjamin.venegassolis).
 
 Previously, I graduated from Civil Mathematical Engineering at Universidad de Concepción (UdeC), Chile. I wrote my undergraduate dissertation under the supervision of [Prof. Snorre Christiansen](https://www.mn.uio.no/math/english/people/aca/snorrec/index.html), titled ["On the discretization of Dirac equations in the framework of Finite Element Systems"](https://repositorio.udec.cl/server/api/core/bitstreams/03b0c59b-14a4-4b8b-9055-f6650849aacf/content).
 
@@ -36,7 +36,9 @@ During the final three years of my undergraduate studies, I was trained as a Num
 
 Nowadays, my work consists mainly in combining tools from this traditional method with tools from other areas of mathematics, such as  algebraic topology and differential geometry, to obtain so-called structure-preserving discretisations, such as those derived from Arnold's [Finite Element Exterior Calculus](https://www.cambridge.org/core/journals/acta-numerica/article/finite-element-exterior-calculus-homological-techniques-and-applications/1A2AEB067BCA561D9ED6D674026539B9?utm_campaign=shareaholic&utm_medium=copy_link&utm_source=bookmark) and Christiansen's [Finite Element Systems](https://www.cambridge.org/core/journals/acta-numerica/article/topics-in-structurepreserving-discretization/75E8704996960B33D1826FC58A244FC8?utm_campaign=shareaholic&utm_medium=copy_link&utm_source=bookmark).
 
-On a broader level, I'm deeply interested in the interplay between Numerical Analysis, Differential Geometry, Functional Analysis and PDEs, as they study similar phenomena from fundamentally different viewpoints, which I believe to be complementary.
+On a broader level, I'm deeply interested in the interplay between Numerical Analysis, Differential Geometry, Functional Analysis and PDEs, as they study similar phenomena from viewpoints I believe to be complementary.
+
+<!--I've been greatly benefited from collaborations with, in alphabetic order, Alonso Bustos-->
 
 </div>
 
